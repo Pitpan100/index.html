@@ -24,9 +24,9 @@
         "seasonality": "Saisonal Neutral"
     },
     "NG=F": {
-        "cot_score": "64% (Optimistisch)",
+        "cot_score": "57% (Optimistisch)",
         "term_structure": "Backwardation (Knappheit)",
-        "inventories": "+7.9K Net Long",
+        "inventories": "+16.0K Net Long",
         "seasonality": "Stark Volatil (Heiz-Peak)"
     },
     "ZS=F": {
